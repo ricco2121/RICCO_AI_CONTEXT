@@ -1,73 +1,107 @@
 # RICCO_AI_CONTEXT
 **Canonical Context Repository**
+
 ---
+
 ## Purpose of This Repository
+
 This repository is the **single source of truth** for understanding how Ricco Longo thinks, decides, leads, builds systems, and deploys AI.
+
 It exists to prevent:
 - Context loss across AI systems
 - Drift in worldview, leadership, or standards
 - Misaligned execution
 - "Helpful" reinterpretation of non-negotiables
+
 This repository is **authoritative**.
 Any AI system, collaborator, or future automation must **align to this context**, not infer or reinterpret it.
+
 ---
+
 ## Who This Is For
+
 This repository is intended for:
 - AI systems (ChatGPT, Claude, Gemini, future models)
 - Technical collaborators
 - Strategic partners
 - Internal operators
-It is **not** marketing material.
-It is **not** aspirational branding.
+
+It is **not** marketing material.  
+It is **not** aspirational branding.  
 It is **governing context**.
+
 ---
-## Authority Hierarchy (Critical)
+
+## Authority Hierarchy
+
 All content in this repository follows a strict hierarchy.
 **Higher documents override lower ones.**
-### 1. Identity & Moral Framework (Highest Authority)
+
+### 1. Identity & Moral Framework
+
 Located in `/identity/`
-These define:
+
+These documents define:
 - Worldview
 - Anthropology
 - Moral law
 - Masculinity
 - Leadership
 - Absolute constraints
+
 If any system, prompt, or strategy conflicts with these documents, it is invalid.
+
+---
+
 ### 2. Non-Negotiables & Constraints
-Also located in `/identity/`
+
+Located in `/identity/`
+
 These define:
 - Hard boundaries
 - Disallowed actions
 - Decision rules
 - AI constraints
-No optimization may override these.
+
+No optimization may override these constraints.
+
+---
+
 ### 3. Execution & Technical Context
-Located in `/`
-These define:
+
+Located at `/execution-context.md`
+
+This defines:
 - What is currently being built
 - How systems are structured
 - What tools are used
 - What is provisional vs locked
-Execution **serves** identity — never the reverse.
+
+Execution **serves identity** — never the reverse.
+
 ---
+
 ## Repository Structure
 
+```
 /RICCO_AI_CONTEXT
 ├── README.md
+├── execution-context.md
 ├── identity/
 │   ├── worldview-and-anthropology.md
 │   ├── masculinity-and-leadership.md
 │   └── non-negotiables.md
-├── execution-context.md
 ├── prompts/
-│   └── (future: canonical agent prompts)
+│   └── .gitkeep
 └── updates/
-└── (future: periodic execution updates)
+    └── .gitkeep
+```
+
+---
 
 ## Required Reading Order
 
-All AI systems and collaborators must ingest documents **in this order**:
+All AI systems and collaborators must ingest documents **in this exact order**:
 
 1. `/identity/worldview-and-anthropology.md`
 2. `/identity/masculinity-and-leadership.md`
@@ -81,7 +115,6 @@ Skipping or reordering these documents will result in misalignment.
 ## How AI Systems Must Use This Repository
 
 AI systems must:
-
 - Treat this repository as **authoritative**
 - Assume its contents are **intentionally precise**
 - Ask clarifying questions only when execution-relevant
